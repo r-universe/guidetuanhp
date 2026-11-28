@@ -6,3 +6,7 @@
 	path = frailtyHLnew
 	url = https://github.com/guidetuanhp/frailtyHLnew
 	branch = main
+[submodule "frailtynew3"]
+	path = frailtynew3
+	url = https://github.com/guidetuanhp/frailtynew3
+	branch = main
