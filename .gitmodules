@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/guidetuanhp/guidetuanhp.r-universe.dev
 	branch = HEAD
+[submodule "frailtyHL"]
+	path = frailtyHL
+	url = https://github.com/guidetuanhp/frailtyHL
+	branch = main
 [submodule "frailtyHLnew"]
 	path = frailtyHLnew
 	url = https://github.com/guidetuanhp/frailtyHLnew
